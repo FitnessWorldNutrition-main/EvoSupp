@@ -263,7 +263,7 @@
           "type": "media",
           "settings": {
             "image": "shopify://shop_images/evosupp_whey.webp",
-            "slide_link": "shopify://collections/whey",
+            "slide_link": "shopify://collections/whey-isolate",
             "use_video": false,
             "video_autoplay": true,
             "column": 2,
