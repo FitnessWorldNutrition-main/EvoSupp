@@ -184,7 +184,7 @@
             
             {%- if product.description != blank -%}
               <div class="product-description-content">
-                {{ product.description | truncate: 300 }}
+                {{ product.description | strip_html | truncate: 300 }}
               </div>
             {%- endif -%}
             
