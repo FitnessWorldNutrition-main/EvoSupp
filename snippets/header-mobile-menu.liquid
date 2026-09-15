@@ -172,7 +172,7 @@
 												{%- for the_collection in block_settings.collection_list -%}
 													<a href="{{ the_collection.url }}" class="mega-menu-collections--collection-{{ layout }}">
 														{% if the_collection.featured_image %}
-															{%- render 'responsive-image', image: the_collection.featured_image | image_url, sizes: sizes, priority: 'low' -%}
+															{%- render 'responsive-image', image: the_collection.featured_image, sizes: sizes, priority: 'low' -%}
 														{% endif %}
 														<span>{{ the_collection.title }}</span>
 													</a>
@@ -241,3 +241,15 @@
 </nav>
 <link rel="stylesheet" href="{{ 'mobile-menu.css' | asset_url }}" media="print" onload="this.media='all'">
 <noscript>{{- 'mobile-menu.css' | asset_url | stylesheet_tag -}}</noscript>
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{%- render 'responsive-image', image: the_collection.featured_image | image_url,
+    sizes: sizes, priority: 'low' -%}"
+  to: "{%- render 'responsive-image', image: the_collection.featured_image, sizes:
+    sizes, priority: 'low' -%}"
+  position: 9747..9849
+{% endcomment %}
