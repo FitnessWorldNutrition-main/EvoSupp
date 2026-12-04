@@ -18,7 +18,7 @@
           "type": "text",
           "settings": {
             "icon": "price_tag",
-            "text": "-20% avec le code EVO20",
+            "text": "-15% avec le code EVO15",
             "link": "",
             "color_bg": "#ff6b00",
             "color_text": "#ffffff"
@@ -28,7 +28,7 @@
           "type": "text",
           "settings": {
             "icon": "price_tag",
-            "text": "-20% avec le code EVO20",
+            "text": "-15% avec le code EVO15",
             "link": "",
             "color_bg": "#ff6b00",
             "color_text": "#ffffff"
@@ -48,7 +48,7 @@
           "type": "text",
           "settings": {
             "icon": "price_tag",
-            "text": "-20% avec le code EVO20",
+            "text": "-15% avec le code EVO15",
             "link": "",
             "color_bg": "#ff6b00",
             "color_text": "#ffffff"
@@ -58,7 +58,7 @@
           "type": "text",
           "settings": {
             "icon": "price_tag",
-            "text": "-20% avec le code EVO20",
+            "text": "-15% avec le code EVO15",
             "link": "",
             "color_bg": "#ff6b00",
             "color_text": "#ffffff"
@@ -131,7 +131,7 @@
             "position": "3",
             "limit_columns": false,
             "max_columns": "4",
-            "promo_1_image": "shopify://shop_images/promo20.webp",
+            "promo_1_image": "shopify://shop_images/INSERT_PROMO_EVO15_03.png",
             "promo_1_heading": "",
             "promo_1_content": "",
             "promo_1_link": "#",
@@ -152,7 +152,7 @@
             "position": "4",
             "limit_columns": false,
             "max_columns": "4",
-            "promo_1_image": "shopify://shop_images/promo20.webp",
+            "promo_1_image": "shopify://shop_images/INSERT_PROMO_EVO15_03.png",
             "promo_1_heading": "",
             "promo_1_content": "",
             "promo_1_link": "#",
