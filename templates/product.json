@@ -77,8 +77,6 @@
             "coupon_box_bg_color": "#fff5f0",
             "coupon_box_text_color": "#ea6b24",
             "coupon_box_icon_color": "#ea6b24"
-            "coupon_box_color": "#ea6b24",
-            "coupon_box_color_link": "#ff6b00"
           }
         },
         "quantity": {
@@ -90,8 +88,8 @@
           "settings": {
             "icon": "lightning_bolt",
             "has_background": true,
-            "text": "<p>-20% sur ta commande avec le code</p>",
-            "coupon_text": "EVO20",
+            "text": "<p>-15% sur ta commande avec le code</p>",
+            "coupon_text": "EVO15",
             "copy_text": "Copier le code",
             "coupon_box_bg_color": "#ffefdd",
             "coupon_box_text_color": "#000000",

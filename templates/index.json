@@ -186,7 +186,7 @@
           "settings": {
             "collection": "meilleures-ventes",
             "enable_promotion": true,
-            "image": "shopify://shop_images/promo20.webp",
+            "image": "shopify://shop_images/INSERT_PROMO_EVO15_03.png",
             "title": "",
             "text": "",
             "link_label": "",
