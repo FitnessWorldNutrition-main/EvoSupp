@@ -17,13 +17,13 @@
   assign price = target.price | default: 1999
 	assign available = target.available | default: false
 
-	# HARDCODED 20% DISCOUNT (EVO20)
+	# HARDCODED 15% DISCOUNT (EVO15)
 	# Original price is the current product price
 	assign original_price = price
 	assign strikethrough_price = original_price
 	
-	# Calculate 20% discount (80% of original price)
-	assign discounted_price = strikethrough_price | times: 80 | divided_by: 100
+	# Calculate 15% discount (85% of original price)
+	assign discounted_price = strikethrough_price | times: 85 | divided_by: 100
 
 	# Format prices
 	assign money_price = discounted_price | money
@@ -36,7 +36,7 @@
   endif
 -%}
 <span class="price evo-discount-price">
-	{%- comment -%} Original price as strikethrough (prix barré) - HARDCODED 20% {%- endcomment -%}
+	{%- comment -%} Original price as strikethrough (prix barré) - HARDCODED 15% {%- endcomment -%}
 	<del>
 		<span>
 			{% if settings.currency_code_enabled %}
@@ -46,7 +46,7 @@
 			{% endif %}
 		</span>
 	</del>
-	{%- comment -%} Discounted price (current price with 20% off shown) {%- endcomment -%}
+	{%- comment -%} Discounted price (current price with 15% off shown) {%- endcomment -%}
 	<ins><span class="amount discounted">{{ money_price }}</span></ins>
 	<small class="unit-price {% if product.selected_or_first_available_variant.unit_price_measurement == nil %} hidden{% endif %}">
 		<span>{{- product.selected_or_first_available_variant.unit_price | money -}}</span>
@@ -60,9 +60,9 @@
 	</small>
 	{%- if show_badges -%}
 		<span class="badges">
-			{%- comment -%} Discount badge - HARDCODED 20% discount {%- endcomment -%}
+			{%- comment -%} Discount badge - HARDCODED 15% discount {%- endcomment -%}
 			{%- assign saved_amount = strikethrough_price | minus: discounted_price | money -%}
-			{%- capture saved_percent -%}20%{%- endcapture -%}
+			{%- capture saved_percent -%}15%{%- endcapture -%}
 			<span class="badge onsale">
 				{%- if settings.sale_badge_type == 'sale' -%}
 				{{ 'products.product.on_sale' | t }}
